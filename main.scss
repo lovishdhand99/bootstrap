@@ -1,0 +1,75 @@
+@import "./node_modules/bootstrap/scss/bootstrap.scss";
+@import "./node_modules/bootstrap/scss/functions";
+@import "./node_modules/bootstrap/scss/variables";
+@import "./node_modules/bootstrap/scss/utilities";
+// @import "~bootstrap/scss/bootstrap";
+// @import "~bootstrap/scss/functions";
+// @import "~bootstrap/scss/variables";
+// @import "~bootstrap/scss/mixins";
+// @import "./abstracts/map-amends";
+// @import "./node_modules/bootstrap/scss/variables";
+// @import "./node_modules/bootstrap/scss/abstracts/variables";
+
+@import "./abstracts/map-amends";
+
+
+// :root{
+//     @each $spacer, $value in $spacers{
+//         --theme-spacer-#{$spacer}: #{$value};
+//     }
+// }
+// @import "variables";
+// @import "~bootstrap/scss/variables";
+// @import "map-amends";
+// $custom-spacers: (
+//     6: $spacer * 3.5,
+//     7: $spacer * 4,
+//     8: $spacer *5
+//     9: $spacer * 6,
+//     10: $spacer * 7,
+// );  
+$utilities: (
+    "spacing":(
+        property:padding,
+        class:spacing,
+        values:(
+            5:5em,
+            10:10em,
+        )
+    )
+);
+
+$spacers: map-merge($spacers, $custom-spacers); 
+$primary: #fb0000;
+$secondary:#252644;
+$success:#718e4c;
+$info: #b2d7e9;
+$warning:#133c3e;
+$danger:yellow;
+// $lovish:yellow;
+
+
+.first{
+    height:10vh;
+    width:10vw;
+}
+.second{
+    height:10vh;
+    width:10vw;
+}
+.third{
+    height:10vh;
+    width:10vw;
+}
+.fourth{
+    height:10vh;
+    width:10vw;
+}
+.fifth{
+    height:10vh;
+    width:10vw;
+}
+.sixth{
+    height:10vh;
+    width:10vw;
+}
